@@ -1,0 +1,62 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1789202379250,
+      "tag": "0000_week_status_lock",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1789210396904,
+      "tag": "0001_restrict_favorites_select",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1789313067248,
+      "tag": "0002_add_calories",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1789313961369,
+      "tag": "0003_add_target_calories_per_serving",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1789407613320,
+      "tag": "0004_favorite_notes",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1789830706490,
+      "tag": "0005_household_rules_lock_weeks",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1789832542231,
+      "tag": "0006_newsletter_schedule",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1790518795855,
+      "tag": "0007_restrict_favorites_read",
+      "breakpoints": true
+    }
+  ]
+}

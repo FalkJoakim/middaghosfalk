@@ -1,0 +1,1 @@
+ALTER TABLE public.household_rules ADD COLUMN IF NOT EXISTS max_same_protein_per_week integer NOT NULL DEFAULT 2;

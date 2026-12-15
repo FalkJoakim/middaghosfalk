@@ -1,0 +1,1 @@
+ALTER TABLE public.recipe_favorites ADD COLUMN IF NOT EXISTS note text NOT NULL DEFAULT '';

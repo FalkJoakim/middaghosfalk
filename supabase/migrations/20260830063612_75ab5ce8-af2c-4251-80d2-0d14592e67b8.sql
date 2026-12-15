@@ -1,0 +1,1 @@
+ALTER TABLE public.household_rules ADD COLUMN IF NOT EXISTS field_order text[] NOT NULL DEFAULT '{}'::text[];

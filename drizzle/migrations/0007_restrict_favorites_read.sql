@@ -1,0 +1,2 @@
+DROP POLICY IF EXISTS "Favoriter läses av inloggade" ON public.recipe_favorites;
+CREATE POLICY "Egna favoriter läses" ON public.recipe_favorites FOR SELECT TO authenticated USING (created_by = auth.uid());

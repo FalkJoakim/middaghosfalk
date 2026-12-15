@@ -1,0 +1,151 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * Designsystem: "Varmt kök" – ny version
+ * Bakgrund #F5EFE4, ytor #FFFCF6, text #2A1F17,
+ * accent #A8452B (terakotta), linjer #E4DACB.
+ * Fraunces för rubriker/logga/datum, Figtree för brödtext/knappar.
+ */
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
+  --font-sans: "Figtree", ui-sans-serif, system-ui, sans-serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-paper: var(--paper);
+  --color-cat-veg: var(--cat-veg);
+  --color-cat-fisk: var(--cat-fisk);
+  --color-cat-kyckling: var(--cat-kyckling);
+  --color-cat-kott: var(--cat-kott);
+  --shadow-card: var(--shadow-card);
+  --shadow-lifted: var(--shadow-lifted);
+}
+
+:root {
+  --radius: 0.625rem;
+  --background: #F5EFE4;
+  --foreground: #2A1F17;
+  --paper: #FFFCF6;
+  --card: #FFFCF6;
+  --card-foreground: #2A1F17;
+  --popover: #FFFCF6;
+  --popover-foreground: #2A1F17;
+  --primary: #A8452B;
+  --primary-foreground: #FFFCF6;
+  --secondary: #E4DACB;
+  --secondary-foreground: #2A1F17;
+  --muted: #E4DACB;
+  --muted-foreground: #6B5D50;
+  --accent: #A8452B;
+  --accent-foreground: #FFFCF6;
+  --destructive: #A8452B;
+  --destructive-foreground: #FFFCF6;
+  --border: #E4DACB;
+  --input: #E4DACB;
+  --ring: #A8452B;
+  --shadow-card: 0 1px 2px rgba(42, 31, 23, 0.04), 0 6px 20px -14px rgba(42, 31, 23, 0.12);
+  --shadow-lifted: 0 2px 6px rgba(42, 31, 23, 0.08), 0 20px 44px -22px rgba(42, 31, 23, 0.22);
+  /* Kategorifärger */
+  --cat-veg: #5F7F4C;
+  --cat-fisk: #3E6A8A;
+  --cat-kyckling: #C08A2E;
+  --cat-kott: #8E3324;
+}
+
+.dark {
+  --background: #1f1812;
+  --foreground: #F5EFE4;
+  --paper: #2a1f17;
+  --card: #2a1f17;
+  --card-foreground: #F5EFE4;
+  --popover: #2a1f17;
+  --popover-foreground: #F5EFE4;
+  --primary: #C0653F;
+  --primary-foreground: #1f1812;
+  --secondary: #3a2e22;
+  --secondary-foreground: #F5EFE4;
+  --muted: #3a2e22;
+  --muted-foreground: #9a8b7a;
+  --accent: #C0653F;
+  --accent-foreground: #1f1812;
+  --destructive: #C0653F;
+  --destructive-foreground: #1f1812;
+  --border: rgba(255, 255, 255, 0.12);
+  --input: rgba(255, 255, 255, 0.16);
+  --ring: #C0653F;
+  --cat-veg: #7BA268;
+  --cat-fisk: #5B8AAA;
+  --cat-kyckling: #D4A040;
+  --cat-kott: #B04A3A;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+}
+
+@utility eyebrow {
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-muted-foreground);
+}
+
+@utility card-warm {
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-card);
+}
+
+@utility hero-rule {
+  height: 3px;
+  width: 3rem;
+  border-radius: 9999px;
+  background-color: var(--color-primary);
+}

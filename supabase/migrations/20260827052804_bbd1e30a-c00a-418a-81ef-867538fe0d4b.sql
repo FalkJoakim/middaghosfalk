@@ -1,0 +1,1 @@
+ALTER TABLE public.household_rules ADD COLUMN IF NOT EXISTS external_recipes_min integer NOT NULL DEFAULT 3;

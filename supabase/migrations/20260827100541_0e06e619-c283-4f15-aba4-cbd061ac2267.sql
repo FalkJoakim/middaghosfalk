@@ -1,0 +1,1 @@
+ALTER TABLE public.household_rules ADD COLUMN IF NOT EXISTS favorite_days_per_week integer NOT NULL DEFAULT 1;
